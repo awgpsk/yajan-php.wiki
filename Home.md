@@ -10,3 +10,7 @@ Yajan-PHP is smart framework for PHP development. It can build enterprise applic
 7.	Master / slave database architecture
 8.	Deferent database schemas in one project
 9.	Can make application with or without database application / website
+
+
+### Installation on unix / linux
+https://github.com/awgpsk/yajan-php/wiki/Installation
