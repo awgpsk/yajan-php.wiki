@@ -1,4 +1,3 @@
-# yajan-php
 Yajan-PHP is smart framework for PHP development. It can build enterprise application and website with in minimal effort of developer. 
 
 ## Feature of Yajan-PHP
